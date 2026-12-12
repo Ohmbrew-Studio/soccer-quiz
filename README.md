@@ -2,7 +2,9 @@
 
 A picture quiz that teaches young soccer players (about age 8, U8–U10) how to spread out, find open space and play their position. 200 questions across 8 topics; each round picks 10 at random from the topics you choose.
 
-**Play it:** https://danielmerb-ux.github.io/soccer-quiz/
+**Play it:** https://ohmbrew-studio.github.io/soccer-quiz/
+
+The repository moved from `danielmerb-ux` to the `Ohmbrew-Studio` organization, so the address changed. The old `danielmerb-ux.github.io` link does not redirect; if you installed the app from it, remove that copy and install again from the new link.
 
 ## Install it like an app
 
