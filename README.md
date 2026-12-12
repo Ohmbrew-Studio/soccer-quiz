@@ -2,7 +2,7 @@
 
 A picture quiz that teaches young soccer players (about age 8, U8–U10) how to spread out, find open space and play their position. 200 questions across 8 topics; each round picks 10 at random from the topics you choose.
 
-**Play it:** https://danielmerb-ux.github.io/soccer-quiz/
+**Play it:** https://ohmbrew-studio.github.io/soccer-quiz/
 
 ## Install it like an app
 
